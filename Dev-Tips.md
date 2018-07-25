@@ -1,5 +1,3 @@
-Welcome to the universale wiki!
-
 Some General Tips while developing
 
 - Caching is a serious issue we face while developing, Hence before ensuring that your view is incorrect and is having styling bugs and wasting endless hours on the internet looking for the solution, make sure you all clear the cache and reload the page once to check. Could also test the page in a different browser/ incognito mode.
